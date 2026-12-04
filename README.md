@@ -8,14 +8,3 @@
 
 
 [All-In-One Price Tool.csv](https://github.com/user-attachments/files/35894570/All-In-One.Price.Tool.csv)
-"Quick Reference – Every Transaction, One Table",,,,,
-"Every total links to the detail tabs, so it updates when you change Inputs.",,,,,
-,,,,,
-Transaction,Base Fee,Includes,🥈 Silver,🥇 Gold (Goal),💎 Platinum +
-🆕 New Service,$55,$12 protection · $50 tablet · $100 min acc.,$217,$267,$317
-➕ Add a Line,$30,$12 protection · $20 tablet · $100 min acc.,$175,$225,$275
-🔄 Free Upgrade,$27,$12 protection · $20 tablet · $100 min acc.,$172,$222,$272
-📶 AC Upgrade (30+ days),$27,+ promo $50–$100 · $20 tablet · $100 min acc. · no protection,$197–$247,$247–$297,$297–$347
-📦 4 for $100,$100,$6/line protection · tablets $50 each · Plat Opt 2: $300 acc.,Opt1 $224 / Opt2 $224,$324,Opt1 $424 / Opt2 $424
-📲 MIM w/ Phone (per line),$10,"+ tax (varies) · tablet via tax · $100 min acc. · $2,000 device limit",Min $110 + tax per line,,
-🪪 MIM SIM Only (entire sale),$10,No device · no tax · $50 accessories for entire sale,$60 total,,
